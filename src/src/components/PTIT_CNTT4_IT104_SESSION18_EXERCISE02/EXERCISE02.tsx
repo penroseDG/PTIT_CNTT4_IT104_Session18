@@ -8,9 +8,9 @@ type User = {
 
 export default function EXERCISE02() {
   const user: User[] = [
-    { id: 1, name: "Đoàn Mạnh Duy", age: 19 },
-    { id: 2, name: "ĐMD", age: 23 },
-    { id: 3, name: "Poddle", age: 3 },
+    { id: 1, name: "Đào Trí Đức", age: 21 },
+    { id: 2, name: "Trang Ăn Cứt", age: 20 },
+    { id: 3, name: "Bun", age: 8 },
   ];
 
   const filterUser = useMemo(() => {
